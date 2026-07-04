@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>节假日旅游 &amp; 交通ルール · 日语口语练习</title>
+<style>
+  :root {
+    --green-dark: #0A7A5E;
+    --green-neon: #00E47C;
+    --green-light: #E8F8F2;
+    --green-mid: #4ECCA3;
+    --bg: #FFFFFF;
+    --text: #333333;
+    --text-light: #666666;
+    --border: #DDD;
+    --code-bg: #F5F7F6;
+    --orange-accent: #E8853B;
+    --orange-light: #FFF3EA;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+    padding: 0;
+  }
+  .hero {
+    background: linear-gradient(135deg, var(--green-dark) 0%, #0D9B7A 100%);
+    color: white;
+    padding: 56px 24px 48px;
+    text-align: center;
+  }
+  .hero h1 { font-size: 2rem; font-weight: 700; letter-spacing: 2px; margin-bottom: 8px; }
+  .hero .sub { font-size: 1.05rem; opacity: .85; }
+  .hero .badge { display: inline-block; background: var(--green-neon); color: #08312A; font-size: .8rem; font-weight: 600; padding: 3px 14px; border-radius: 20px; margin-top: 8px; }
+  .hero .meta { font-size: .82rem; opacity: .65; margin-top: 10px; }
+  .container { max-width: 840px; margin: 0 auto; padding: 32px 20px 80px; }
+  section { margin-bottom: 40px; }
+
+  /* Topic divider */
+  .topic-divider {
+    text-align: center;
+    margin: 48px 0;
+    padding: 20px;
+    background: linear-gradient(135deg, var(--green-dark), #0D9B7A);
+    border-radius: 12px;
+    color: white;
+  }
+  .topic-divider .arrow { font-size: 1.8rem; display: block; margin-bottom: 6px; }
+  .topic-divider h3 { font-size: 1.1rem; font-weight: 600; }
+  .topic-divider p { font-size: .85rem; opacity: .8; margin-top: 4px; }
+
+  /* Transition bridge */
+  .transition-bridge {
+    background: var(--orange-light);
+    border-left: 4px solid var(--orange-accent);
+    border-radius: 0 8px 8px 0;
+    padding: 16px 20px;
+    margin: 24px 0;
+  }
+  .transition-bridge .label {
+    font-weight: 700;
+    color: var(--orange-accent);
+    font-size: .8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+  }
+  .transition-bridge p { font-size: .88rem; color: #444; }
+  .transition-bridge .jp { font-size: .88rem; color: var(--green-dark); font-weight: 500; margin-top: 4px; }
+
+  .section-header {
+    display: flex; align-items: center; gap: 12px; margin-bottom: 18px;
+  }
+  .section-header .num {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 36px; height: 36px; border-radius: 8px;
+    background: var(--green-dark); color: white; font-weight: 700; font-size: .95rem; flex-shrink: 0;
+  }
+  .section-header h2 { font-size: 1.2rem; color: var(--green-dark); font-weight: 700; }
+  .section-header .time {
+    margin-left: auto; font-size: .78rem; color: var(--text-light);
+    background: var(--green-light); padding: 2px 10px; border-radius: 12px; white-space: nowrap;
+  }
+
+  .tbl-wrap { overflow-x: auto; margin: 12px 0 16px; border-radius: 8px; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+  th { background: var(--green-dark); color: white; font-weight: 600; text-align: left; padding: 8px 12px; white-space: nowrap; }
+  td { padding: 7px 12px; border-bottom: 1px solid #EEE; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: #FAFCFB; }
+  td:first-child { font-weight: 500; white-space: nowrap; }
+  td:nth-child(2) { color: var(--text-light); }
+
+  .card {
+    background: var(--green-light); border-left: 4px solid var(--green-dark);
+    border-radius: 0 8px 8px 0; padding: 16px 20px; margin: 14px 0;
+  }
+  .card-title { font-weight: 700; color: var(--green-dark); margin-bottom: 6px; font-size: .95rem; }
+  .card p, .card li { font-size: .88rem; color: #444; }
+  .card ul { padding-left: 20px; margin: 6px 0; }
+  .card li { margin-bottom: 3px; }
+
+  .grammar-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; margin: 12px 0;
+  }
+  .grammar-item {
+    border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; transition: border-color .2s;
+  }
+  .grammar-item:hover { border-color: var(--green-mid); }
+  .grammar-item .jp { font-weight: 600; color: var(--green-dark); }
+  .grammar-item .cn { font-size: .82rem; color: var(--text-light); margin-bottom: 4px; }
+  .grammar-item .ex { font-size: .82rem; color: #555; background: var(--code-bg); padding: 4px 8px; border-radius: 4px; margin-top: 4px; }
+
+  .step-flow { margin: 16px 0; }
+  .step {
+    display: flex; gap: 14px; margin-bottom: 16px; padding: 14px 18px;
+    border-radius: 8px; border: 1px solid var(--border); transition: box-shadow .2s;
+  }
+  .step:hover { box-shadow: 0 2px 10px rgba(10,122,94,.08); }
+  .step-letter {
+    flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%;
+    background: var(--green-dark); color: white; display: flex;
+    align-items: center; justify-content: center; font-weight: 700; font-size: .85rem;
+  }
+  .step-body { flex: 1; }
+  .step-title { font-weight: 600; color: var(--green-dark); margin-bottom: 4px; }
+  .step-body ul { padding-left: 18px; margin: 4px 0; }
+  .step-body li { font-size: .85rem; margin-bottom: 2px; }
+
+  .rp-box {
+    border: 1px solid var(--border); border-radius: 8px; padding: 14px 18px;
+    margin: 10px 0; background: #FBFDFC;
+  }
+  .rp-box .rp-title { font-weight: 600; color: var(--green-dark); margin-bottom: 6px; font-size: .9rem; }
+  .rp-line { font-size: .85rem; margin-bottom: 2px; }
+  .rp-line .speaker { font-weight: 600; color: var(--green-dark); }
+
+  .tip-list { padding-left: 20px; margin: 8px 0; }
+  .tip-list li { font-size: .88rem; margin-bottom: 4px; }
+
+  .tag { display: inline-block; font-size: .75rem; padding: 1px 8px; border-radius: 10px; margin-right: 4px; margin-bottom: 4px; background: #E8F2EE; color: #0A7A5E; }
+
+  footer { text-align: center; font-size: .78rem; color: #999; padding: 32px 20px; border-top: 1px solid #EEE; margin-top: 20px; }
+
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 1.5rem; }
+    .container { padding: 20px 16px 60px; }
+    .step { flex-direction: column; gap: 6px; }
+    .grammar-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>🗾 节假日旅游 &amp; 🚲 交通ルール</h1>
+  <div class="sub">中日祝日の違い → 交通手段の違いまで、会話でつなげよう</div>
+  <span class="badge">N3-N4 レベル · 敬体（ですます調）</span>
+  <div class="meta">想定時間：約75分 | 2部構成＋トランジションで自然な流れ</div>
+</div>
+
+<div class="container">
+
+<!-- ============================================================ -->
+<!-- PART 1: 节假日旅游 -->
+<!-- ============================================================ -->
+
+<h2 style="color:var(--green-dark);font-size:.8rem;letter-spacing:2px;text-transform:uppercase;margin-bottom:4px;">Part 1</h2>
+
+<section>
+  <div class="section-header">
+    <span class="num">1</span>
+    <h2>導入 — ウォーミングアップ</h2>
+    <span class="time">5分</span>
+  </div>
+  <p style="font-size:.9rem;color:var(--text-light);margin-bottom:10px;">从之前的假期话题出发，快速进入状态。</p>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th style="width:38%">老师的提问</th><th>参考回答方向</th></tr></thead>
+      <tbody>
+        <tr><td>前回（ぜんかい）の授業（じゅぎょう）の後（あと）、何（なに）か休（やす）みがありましたか？</td><td>いいえ、特にありませんでした／はい、週末（しゅうまつ）がありました</td></tr>
+        <tr><td>ゴールデンウィークについて、前回話しましたが、他（ほか）に日本の祝日（しゅくじつ）を知っていますか？</td><td>お盆（ぼん）やシルバーウィークなどを知っています</td></tr>
+        <tr><td>今回（こんかい）はまず、**中日の祝日制度（せいど）の違い**を話してみましょう</td><td>はい、わかりました</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="section-header">
+    <span class="num">2</span>
+    <h2>語彙 — 祝日・制度</h2>
+    <span class="time">5分</span>
+  </div>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>日本語</th><th>中文</th><th>備考</th></tr></thead>
+      <tbody>
+        <tr><td>祝日（しゅくじつ）</td><td>法定节假日</td><td></td></tr>
+        <tr><td>国民の祝日（こくみんのしゅくじつ）</td><td>日本国民节日</td><td>一年16個</td></tr>
+        <tr><td>連休（れんきゅう）</td><td>连休</td><td></td></tr>
+        <tr><td>大型連休（おおがたれんきゅう）</td><td>长假</td><td></td></tr>
+        <tr><td>ゴールデンウィーク（GW）</td><td>黄金周</td><td>4月末〜5月初</td></tr>
+        <tr><td>お盆（ぼん）</td><td>盂兰盆节</td><td>8月（法定ではないが多くの会社が休み）</td></tr>
+        <tr><td>年末年始（ねんまつねんし）</td><td>年末年初</td><td>12/29〜1/3</td></tr>
+        <tr><td>振替休日（ふりかえきゅうじつ）</td><td>调休（日式）</td><td>法定节日落在周日时，顺延周一放假</td></tr>
+        <tr><td>振替出勤（ふりかえしゅっきん）</td><td>调休上班（中式）</td><td>为了凑连休，前后周末上班</td></tr>
+        <tr><td>有給休暇（ゆうきゅうきゅうか）</td><td>带薪休假</td><td>日本取得率約60%</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="section-header">
+    <span class="num">3</span>
+    <h2>中日祝日制度 — 違いを理解する</h2>
+    <span class="time">15分</span>
+  </div>
+
+  <h3 style="font-size:.95rem;color:var(--green-dark);margin-bottom:8px;">📌 老师讲解要点</h3>
+
+  <div class="card">
+    <div class="card-title">🇯🇵 日本の祝日制度の特徴</div>
+    <ul>
+      <li>「国民の祝日」= 年間16日、法律で固定</li>
+      <li>祝日が日曜日の場合 → 翌月曜日が「振替休日」</li>
+      <li>祝日と祝日にはさまれた平日 → 「国民の休日」になる</li>
+      <li>GW：4/29（昭和の日）〜5/5（こどもの日）が集中</li>
+      <li>お盆は「祝日」ではないが、多くの企業が休み</li>
+      <li>有給休暇は法律で最低10日〜20日付与されるが、取得率は約60%</li>
+      <li>月曜日が祝日になる「ハッピーマンデー制度」がある（成人の日・海の日・敬老の日・スポーツの日）</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="card-title">🇨🇳 中国の祝日制度の特徴（学生が説明）</div>
+    <ul>
+      <li>法定节日：春節・国慶節・労働節・清明節・端午節・中秋節など</li>
+      <li>大型連休は主に3回：春節（7日）、国慶節（7日）、労働節（5日）</li>
+      <li>振替出勤（前后周末调休）がある → 連休の前後の週末に出勤する</li>
+      <li>有給休暇は勤続年数による（最低5日〜15日）</li>
+      <li>実際には有給を取りにくい雰囲気がある</li>
+      <li>祝日になると、観光地が非常に混雑する</li>
+    </ul>
+  </div>
+
+  <h3 style="font-size:.95rem;color:var(--green-dark);margin:14px 0 8px;">🗣️ 会話の流れ</h3>
+
+  <div class="step-flow">
+    <div class="step">
+      <div class="step-letter">A</div>
+      <div class="step-body">
+        <div class="step-title">制度の基本比較</div>
+        <ul>
+          <li><strong>老师问</strong>：日本の祝日は年間何日あるか知っていますか？ → <span style="color:#555">16日と聞いたことがあります</span></li>
+          <li><strong>老师问</strong>：中国の祝日は全部で何日ぐらいですか？ → <span style="color:#555">法定で11日ですが、連休にすると長くなります</span></li>
+          <li><strong>老师问</strong>：「振替出勤」についてどう思いますか？ → <span style="color:#555">連休のために週末に出勤するのは大変ですが、旅行には行きやすいです</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-letter">B</div>
+      <div class="step-body">
+        <div class="step-title">祝日の過ごし方の違い</div>
+        <ul>
+          <li><strong>老师问</strong>：日本の人は連休に何をしますか？（老师说明） → <span style="color:#555">帰省する人、海外旅行に行く人、家でのんびりする人</span></li>
+          <li><strong>老师问</strong>：中国の人は連休に何をしますか？ → <span style="color:#555">多くの人が国内旅行に行きます。観光地はとても混みます</span></li>
+          <li><strong>老师问</strong>：オミさんは連休にいつも何をしますか？ → <span style="color:#555">混むので、あまり出かけないことが多いです</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- TRANSITION: 旅游交通 → 日常交通 -->
+<!-- ============================================================ -->
+
+<div class="transition-bridge">
+  <div class="label">⛩️ トランジション — 自然な話題転換</div>
+  <p><strong>从旅游聊到日常交通的过渡设计</strong></p>
+  <p>老师在讨论完"连休去哪里"之后，自然引出旅行中的交通方式。</p>
+  <p class="jp">👉 旅行中にどんな交通手段（こうつうしゅだん）を使いますか？<br>👉 新幹線？飛行機？それともレンタカー？<br>👉 日本の公共交通機関（こうきょうこうつうきかん）は便利ですよね。<br>👉 ところで、普段（ふだん）の通勤（つうきん）や買い物では、どんな交通手段を使っていますか？</p>
+</div>
+
+<!-- ============================================================ -->
+<!-- PART 2: 交通ルール・自転車と公共交通 -->
+<!-- ============================================================ -->
+
+<div class="topic-divider">
+  <span class="arrow">🚃 → 🚲</span>
+  <h3>Part 2 — 交通ルール・自転車と公共交通</h3>
+  <p>旅行の交通 → 普段の通勤 → 自転車文化の違いへ</p>
+</div>
+
+<section>
+  <div class="section-header">
+    <span class="num">4</span>
+    <h2>語彙 — 交通・自転車</h2>
+    <span class="time">8分</span>
+  </div>
+
+  <h3 style="font-size:.95rem;color:var(--green-dark);margin:4px 0 6px;">① 交通手段</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>日本語</th><th>中文</th></tr></thead>
+      <tbody>
+        <tr><td>交通手段（こうつうしゅだん）</td><td>交通方式</td></tr>
+        <tr><td>公共交通機関（こうきょうこうつうきかん）</td><td>公共交通</td></tr>
+        <tr><td>満員電車（まんいんでんしゃ）</td><td>满载的电车</td></tr>
+        <tr><td>ラッシュアワー</td><td>高峰期</td></tr>
+        <tr><td>定期券（ていきけん）</td><td>月票/通勤定期</td></tr>
+        <tr><td>ICカード（Suica／PASMO）</td><td>交通IC卡</td></tr>
+        <tr><td>遅延（ちえん）</td><td>晚点</td></tr>
+        <tr><td>乗り換え（のりかえ）</td><td>换乘</td></tr>
+        <tr><td>〇番線（なんばんせん）</td><td>〇号站台</td></tr>
+        <tr><td>最終電車（さいしゅうでんしゃ）</td><td>末班车</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 style="font-size:.95rem;color:var(--green-dark);margin:16px 0 6px;">② 自転車関連</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>日本語</th><th>中文</th></tr></thead>
+      <tbody>
+        <tr><td>自転車（じてんしゃ）</td><td>自行车</td></tr>
+        <tr><td>電動自転車（でんどうじてんしゃ）</td><td>电动车/电瓶车</td></tr>
+        <tr><td>原付（げんつき）／原動機付自転車</td><td>50cc以下摩托车</td></tr>
+        <tr><td>歩道（ほどう）</td><td>人行道</td></tr>
+        <tr><td>車道（しゃどう）</td><td>机动车道</td></tr>
+        <tr><td>信号（しんごう）</td><td>红绿灯</td></tr>
+        <tr><td>交差点（こうさてん）</td><td>十字路口</td></tr>
+        <tr><td>ヘルメット</td><td>头盔</td></tr>
+        <tr><td>ながら運転（うんてん）</td><td>骑车看手机</td></tr>
+        <tr><td>駐輪場（ちゅうりんじょう）</td><td>自行车停车场</td></tr>
+        <tr><td>放置自転車（ほうちじてんしゃ）</td><td>乱停乱放的自行车</td></tr>
+        <tr><td>鍵（かぎ）をかける</td><td>上锁</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 style="font-size:.95rem;color:var(--green-dark);margin:16px 0 6px;">③ 交通ルール・マナー</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>日本語</th><th>中文</th></tr></thead>
+      <tbody>
+        <tr><td>交通ルール（こうつうルール）</td><td>交通规则</td></tr>
+        <tr><td>違反（いはん）する</td><td>违反</td></tr>
+        <tr><td>罰金（ばっきん）</td><td>罚款</td></tr>
+        <tr><td>免許（めんきょ）</td><td>驾照</td></tr>
+        <tr><td>優先（ゆうせん）</td><td>优先</td></tr>
+        <tr><td>一時停止（いちじていし）</td><td>暂停</td></tr>
+        <tr><td>歩行者優先（ほこうしゃゆうせん）</td><td>行人优先</td></tr>
+        <tr><td>マナー</td><td>礼仪/规范</td></tr>
+        <tr><td>車内でのマナー</td><td>车内礼仪（优先席・電話禁止）</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="section-header">
+    <span class="num">5</span>
+    <h2>表現パターン — 使える文法</h2>
+    <span class="time">8分</span>
+  </div>
+
+  <div class="grammar-grid">
+    <div class="grammar-item">
+      <div class="cn">不允许……（禁止）</div>
+      <div class="jp">〜てはいけません</div>
+      <div class="ex">歩道を自転車で走ってはいけません</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">必须……（义务）</div>
+      <div class="jp">〜なければなりません</div>
+      <div class="ex">夜はライトをつけなければなりません</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">可以不……</div>
+      <div class="jp">〜なくてもいいです</div>
+      <div class="ex">自転車は免許がなくてもいいです</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">最好……（劝告）</div>
+      <div class="jp">〜たほうがいいです</div>
+      <div class="ex">ヘルメットをかぶったほうがいいです</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">有过……经历</div>
+      <div class="jp">〜たことがあります</div>
+      <div class="ex">満員電車に乗ったことがあります</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">与……相比</div>
+      <div class="jp">〜と比べて／〜に比べて</div>
+      <div class="ex">中国と比べて、日本の自転車ルールは厳しいです</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">有时会……（倾向）</div>
+      <div class="jp">〜ことがあります</div>
+      <div class="ex">雨の日は電車が遅れることがあります</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">前者比后者更……</div>
+      <div class="jp">〜のほうが〜より〜</div>
+      <div class="ex">自転車のほうが電車より速いです（短い距離の場合）</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">尽量……（习惯性努力）</div>
+      <div class="jp">〜ようにしています</div>
+      <div class="ex">電車の中では電話しないようにしています</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">听说……</div>
+      <div class="jp">〜そうです</div>
+      <div class="ex">中国では電動自転車がとても多いそうです</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">被规定为……</div>
+      <div class="jp">〜ことになっています</div>
+      <div class="ex">日本では自転車は車道を走ることになっています</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">太……（过度）</div>
+      <div class="jp">〜すぎる</div>
+      <div class="ex">ラッシュアワーは人が多すぎます</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-header">
+    <span class="num">6</span>
+    <h2>会話の流れ — ディスカッション</h2>
+    <span class="time">20分</span>
+  </div>
+
+  <!-- Step A -->
+  <div class="step-flow">
+    <div class="step">
+      <div class="step-letter">A</div>
+      <div class="step-body">
+        <div class="step-title">旅行中の交通手段（从旅游交通切入）</div>
+        <ul>
+          <li><strong>老师问</strong>：旅行（りょこう）に行くとき、どんな交通手段（こうつうしゅだん）を使いますか？ → <span style="color:#555">新幹線（しんかんせん）や飛行機（ひこうき）を使うことが多いです</span></li>
+          <li><strong>老师问</strong>：レンタカーを使ったことがありますか？ → <span style="color:#555">はい、あります。でも日本の運転（うんてん）は最初（さいしょ）ちょっと緊張（きんちょう）しました</span></li>
+          <li><strong>老师问</strong>：日本の公共交通（こうきょうこうつう）はどう思いますか？ → <span style="color:#555">とても便利（べんり）だと思います。時間（じかん）どおりに来ますから</span></li>
+          <li><strong>老师</strong>：そうですよね。では、**普段（ふだん）の生活（せいかつ）では**、どんな交通手段を使っていますか？</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Step B -->
+    <div class="step">
+      <div class="step-letter">B</div>
+      <div class="step-body">
+        <div class="step-title">普段の通勤・移動手段</div>
+        <ul>
+          <li><strong>老师问</strong>：普段の通勤（つうきん）は何を使いますか？ → <span style="color:#555">自転車（じてんしゃ）です。または電車（でんしゃ）です</span></li>
+          <li><strong>老师问</strong>：通勤にどのくらい時間がかかりますか？ → <span style="color:#555">だいたい30分（ぷん）ぐらいです</span></li>
+          <li><strong>老师问</strong>：満員電車（まんいんでんしゃ）に乗ったことがありますか？ → <span style="color:#555">東京（とうきょう）で経験（けいけん）しました。とても疲（つか）れました</span></li>
+          <li><strong>老师问</strong>：中国の大都市（だいとし）の通勤はどうですか？ → <span style="color:#555">上海も地下鉄（ちかてつ）が混（こ）みます。でも日本のほどではありません</span></li>
+          <li><strong>老师补充</strong>：日本では「満員電車」は当たり前で、特に東京のラッシュアワーは有名です</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Step C -->
+    <div class="step">
+      <div class="step-letter">C</div>
+      <div class="step-body">
+        <div class="step-title">自転車文化・ルールの中日比較  ⭐ 核心对比</div>
+        <ul>
+          <li><strong>老师问</strong>：中国では自転車や電動自転車（でんどうじてんしゃ）に乗る人は多いですか？ → <span style="color:#555">非常に多いです。特に電動自転車はどこにでもあります</span></li>
+          <li><strong>老师问</strong>：中国では自転車はどこを走りますか？歩道？車道？ → <span style="color:#555">中国では歩道を走る人が多いです。ルールはあまり厳しくありません</span></li>
+          <li><strong>老师讲解</strong>：日本では自転車は**原則（げんそく）車道（しゃどう）**を走ることになっています。歩道を走ってはいけません（例外あり）</li>
+          <li><strong>老师问</strong>：ヘルメットをかぶる人は中国では多いですか？ → <span style="color:#555">電動自転車の人もあまりかぶらないです。日本の方がルールが厳しいですね</span></li>
+          <li><strong>老师问</strong>：中国では駐輪（ちゅうりん）はどうですか？ → <span style="color:#555">駅の前にたくさん止めてあります。ルールはあまりありません</span></li>
+          <li><strong>老师补充</strong>：日本では放置自転車（ほうちじてんしゃ）に罰金（ばっきん）があります</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Step D -->
+    <div class="step">
+      <div class="step-letter">D</div>
+      <div class="step-body">
+        <div class="step-title">電車内のマナー・交通マナー</div>
+        <ul>
+          <li><strong>老师问</strong>：日本の電車の中でどんなマナーがありますか？（老师说明） → <span style="color:#555">電話（でんわ）をしない、優先席（ゆうせんせき）を譲る（ゆずる）、大声（おおごえ）で話さない</span></li>
+          <li><strong>老师问</strong>：中国の電車の中はどうですか？ → <span style="color:#555">日本より（に比べて）少し（すこし）賑（にぎ）やかです。電話をしている人もいます</span></li>
+          <li><strong>老师问</strong>：中国の人は並ぶ（ならぶ）マナーはどうですか？ → <span style="color:#555">最近（さいきん）は整列（せいれつ）して乗る人が増（ふ）えました</span></li>
+          <li><strong>老师问</strong>：あなたは電車の中でよく何をしますか？ → <span style="color:#555">スマホを見たり、音楽（おんがく）を聞いたりしています</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-header">
+    <span class="num">7</span>
+    <h2>ロールプレイ</h2>
+    <span class="time">8分</span>
+  </div>
+
+  <div class="rp-box">
+    <div class="rp-title">🎭 场景①：在车站问路</div>
+    <div class="rp-line"><span class="speaker">A：</span>すみません、ここから東京駅まではどうやって行けますか？</div>
+    <div class="rp-line"><span class="speaker">B：</span>地下鉄の銀座線（ぎんざせん）に乗って、赤坂見附（あかさかみつけ）で乗り換えてください。</div>
+    <div class="rp-line"><span class="speaker">A：</span>乗り換えは難しいですか？</div>
+    <div class="rp-line"><span class="speaker">B：</span>いいえ、同じホームですから、簡単ですよ。ICカードはお持ちですか？</div>
+    <div class="rp-line"><span class="speaker">A：</span>持っています。Suicaがあります。</div>
+  </div>
+
+  <div class="rp-box">
+    <div class="rp-title">🎭 场景②：中日自転車ルールの違いについて話す</div>
+    <div class="rp-line"><span class="speaker">A：</span>中国では自転車で歩道を走ってもいいんですか？</div>
+    <div class="rp-line"><span class="speaker">B：</span>中国ではあまりルールが厳しくないので、歩道を走る人が多いです。</div>
+    <div class="rp-line"><span class="speaker">A：</span>日本では原則（げんそく）として車道（しゃどう）を走らなければなりません。</div>
+    <div class="rp-line"><span class="speaker">B：</span>そうなんですか。知りませんでした。ヘルメットもかぶらなければなりませんか？</div>
+    <div class="rp-line"><span class="speaker">A：</span>努力義務（どりょくぎむ）ですが、最近はかぶる人が増えています。</div>
+  </div>
+
+  <div class="rp-box">
+    <div class="rp-title">🎭 场景③：満員電車の体験</div>
+    <div class="rp-line"><span class="speaker">A：</span>東京の満員電車（まんいんでんしゃ）に乗ったことがありますか？</div>
+    <div class="rp-line"><span class="speaker">B：</span>はい、一度（いちど）だけあります。人が多すぎて、とても疲れました。</div>
+    <div class="rp-line"><span class="speaker">A：</span>そうですよね。特にラッシュアワーは大変です。でも、日本の電車は時間通りに来ますよね。</div>
+    <div class="rp-line"><span class="speaker">B：</span>そうですね。そこはすごいと思います。中国の電車もだんだん正確（せいかく）になってきました。</div>
+  </div>
+</section>
+
+<section>
+  <div class="section-header">
+    <span class="num">8</span>
+    <h2>まとめ &amp; フィードバック</h2>
+    <span class="time">5分</span>
+  </div>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>老师的总结提问</th></tr></thead>
+      <tbody>
+        <tr><td>今日の会話で、一番（いちばん）印象（いんしょう）に残った（のこった）違いはなんですか？</td></tr>
+        <tr><td>「祝日の過ごし方」と「交通ルール」、どちらの方が面白かったですか？</td></tr>
+        <tr><td>新しく覚えた（おぼえた）言葉（ことば）はありますか？</td></tr>
+        <tr><td>次のレッスンで話したいテーマはありますか？</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ====== 老师提示 ====== -->
+<section>
+  <div class="section-header">
+    <span class="num">—</span>
+    <h2>📌 老师提示 — 对话引导技巧</h2>
+  </div>
+  <ul class="tip-list">
+    <li><strong>过渡是关键</strong>：旅行交通→日常交通的转换要自然，用「ところで」「普段は」等接续词</li>
+    <li><strong>比较意识</strong>：每个话题都引导学生做中日对比（「中国と比べてどうですか？」）</li>
+    <li><strong>体験談（体验分享）</strong>：问学生有没有实际体验过（満員電車・自転車で事故・日本の交通ルール違反）</li>
+    <li><strong>自転車の基本ルール</strong>：老师需要提前确认日本的自行车规则（车道原则、夜间开灯义务、保险加入义务、ヘルメット努力義務）</li>
+    <li><strong>注意区分</strong>：日本語で「自転車」= 自行车，「電動自転車」= 电动自行车（日式助力型），中国式电瓶车在日语中一般也称作「電動自転車」</li>
+  </ul>
+</section>
+
+<footer>
+  作成日：2026-07-04 &nbsp;·&nbsp; N3-N4 日语口语练习 &nbsp;·&nbsp; 🗾 节假日旅游 → 🚲 交通ルール
+</footer>
+
+</div>
+</body>
+</html>
