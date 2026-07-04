@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>节假日旅游 · 日语口语练习提纲</title>
+<style>
+  :root {
+    --green-dark: #0A7A5E;
+    --green-neon: #00E47C;
+    --green-light: #E8F8F2;
+    --green-mid: #4ECCA3;
+    --bg: #FFFFFF;
+    --text: #333333;
+    --text-light: #666666;
+    --border: #DDD;
+    --code-bg: #F5F7F6;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+    padding: 0;
+  }
+  /* ========== HERO ========== */
+  .hero {
+    background: linear-gradient(135deg, var(--green-dark) 0%, #0D9B7A 100%);
+    color: white;
+    padding: 56px 24px 48px;
+    text-align: center;
+  }
+  .hero h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+  }
+  .hero .sub {
+    font-size: 1.05rem;
+    opacity: .85;
+    margin-bottom: 6px;
+  }
+  .hero .badge {
+    display: inline-block;
+    background: var(--green-neon);
+    color: #08312A;
+    font-size: .8rem;
+    font-weight: 600;
+    padding: 3px 14px;
+    border-radius: 20px;
+    margin-top: 8px;
+  }
+  .hero .meta {
+    font-size: .82rem;
+    opacity: .65;
+    margin-top: 10px;
+  }
+  /* ========== LAYOUT ========== */
+  .container {
+    max-width: 840px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+  }
+  /* ========== SECTIONS ========== */
+  section { margin-bottom: 40px; }
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .section-header .num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px; height: 36px;
+    border-radius: 8px;
+    background: var(--green-dark);
+    color: white;
+    font-weight: 700;
+    font-size: .95rem;
+    flex-shrink: 0;
+  }
+  .section-header h2 {
+    font-size: 1.2rem;
+    color: var(--green-dark);
+    font-weight: 700;
+  }
+  .section-header .time {
+    margin-left: auto;
+    font-size: .78rem;
+    color: var(--text-light);
+    background: var(--green-light);
+    padding: 2px 10px;
+    border-radius: 12px;
+    white-space: nowrap;
+  }
+
+  /* ========== TABLES ========== */
+  .tbl-wrap {
+    overflow-x: auto;
+    margin: 12px 0 16px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .9rem;
+  }
+  th {
+    background: var(--green-dark);
+    color: white;
+    font-weight: 600;
+    text-align: left;
+    padding: 8px 12px;
+    white-space: nowrap;
+  }
+  td {
+    padding: 7px 12px;
+    border-bottom: 1px solid #EEE;
+    vertical-align: top;
+  }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: #FAFCFB; }
+  td:first-child { font-weight: 500; white-space: nowrap; }
+  td:nth-child(2) { color: var(--text-light); }
+
+  /* ========== CARDS ========== */
+  .card {
+    background: var(--green-light);
+    border-left: 4px solid var(--green-dark);
+    border-radius: 0 8px 8px 0;
+    padding: 16px 20px;
+    margin: 14px 0;
+  }
+  .card-title {
+    font-weight: 700;
+    color: var(--green-dark);
+    margin-bottom: 6px;
+    font-size: .95rem;
+  }
+  .card p, .card li { font-size: .88rem; color: #444; }
+  .card ul { padding-left: 20px; margin: 6px 0; }
+  .card li { margin-bottom: 3px; }
+
+  /* ========== GRAMMAR GRID ========== */
+  .grammar-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 12px;
+    margin: 12px 0;
+  }
+  .grammar-item {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 14px;
+    transition: border-color .2s;
+  }
+  .grammar-item:hover { border-color: var(--green-mid); }
+  .grammar-item .jp { font-weight: 600; color: var(--green-dark); }
+  .grammar-item .cn { font-size: .82rem; color: var(--text-light); margin-bottom: 4px; }
+  .grammar-item .ex {
+    font-size: .82rem;
+    color: #555;
+    background: var(--code-bg);
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-top: 4px;
+  }
+
+  /* ========== FLOW ========== */
+  .step-flow { margin: 16px 0; }
+  .step {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 16px;
+    padding: 14px 18px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    transition: box-shadow .2s;
+  }
+  .step:hover { box-shadow: 0 2px 10px rgba(10,122,94,.08); }
+  .step-letter {
+    flex-shrink: 0;
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    background: var(--green-dark);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: .85rem;
+  }
+  .step-body { flex: 1; }
+  .step-title {
+    font-weight: 600;
+    color: var(--green-dark);
+    margin-bottom: 4px;
+  }
+  .step-body ul { padding-left: 18px; margin: 4px 0; }
+  .step-body li { font-size: .85rem; margin-bottom: 2px; }
+
+  /* ========== ROLEPLAY ========== */
+  .rp-box {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 10px 0;
+    background: #FBFDFC;
+  }
+  .rp-box .rp-title { font-weight: 600; color: var(--green-dark); margin-bottom: 6px; font-size: .9rem; }
+  .rp-line { font-size: .85rem; margin-bottom: 2px; }
+  .rp-line .speaker { font-weight: 600; color: var(--green-dark); }
+
+  /* ========== TIPS ========== */
+  .tip-list { padding-left: 20px; margin: 8px 0; }
+  .tip-list li { font-size: .88rem; margin-bottom: 4px; }
+
+  /* ========== BONUS ========== */
+  .tag { display: inline-block; font-size: .75rem; padding: 1px 8px; border-radius: 10px; margin-right: 4px; margin-bottom: 4px; background: #E8F2EE; color: #0A7A5E; }
+
+  /* ========== FOOTER ========== */
+  footer {
+    text-align: center;
+    font-size: .78rem;
+    color: #999;
+    padding: 32px 20px;
+    border-top: 1px solid #EEE;
+    margin-top: 20px;
+  }
+
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 1.5rem; }
+    .container { padding: 20px 16px 60px; }
+    .step { flex-direction: column; gap: 6px; }
+    .grammar-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ====== HERO ====== -->
+<div class="hero">
+  <h1>🗾 节假日旅游 · 日语口语练习</h1>
+  <div class="sub">中日祝日の違い &amp; 旅行習慣を話そう</div>
+  <span class="badge">N3-N4 レベル · 敬体（ですます調）</span>
+  <div class="meta">想定時間：約60分 | テーマ：祝日・旅行・文化比較</div>
+</div>
+
+<div class="container">
+
+<!-- ====== 1 ====== -->
+<section>
+  <div class="section-header">
+    <span class="num">1</span>
+    <h2>導入 — ウォーミングアップ</h2>
+    <span class="time">5〜10分</span>
+  </div>
+  <p style="font-size:.9rem;color:var(--text-light);margin-bottom:10px;">从简单问答开始，自然导入"休息"→"旅行"的话题。</p>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr><th style="width:38%">老师的提问</th><th>参考回答方向（N3-N4）</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>最近（さいきん）休（やす）みがありましたか？</td><td>先週（せんしゅう）端午節（たんごせつ）の休みがありました</td></tr>
+        <tr><td>何（なに）をしましたか？</td><td>家族（かぞく）と旅行に行きました／家でゆっくりしました</td></tr>
+        <tr><td>普段（ふだん）、休みはどのように過（す）ごしますか？</td><td>たいてい寝たり、本を読んだりしています</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ====== 2 ====== -->
+<section>
+  <div class="section-header">
+    <span class="num">2</span>
+    <h2>語彙 — トピック別重要単語</h2>
+    <span class="time">10分</span>
+  </div>
+
+  <h3 style="font-size:.95rem;color:var(--green-dark);margin:4px 0 6px;">① 祝日・休日</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>日本語</th><th>中文</th><th>備考</th></tr></thead>
+      <tbody>
+        <tr><td>祝日（しゅくじつ）</td><td>法定节假日</td><td></td></tr>
+        <tr><td>連休（れんきゅう）</td><td>连休</td><td></td></tr>
+        <tr><td>大型連休（おおがたれんきゅう）</td><td>长假</td><td></td></tr>
+        <tr><td>ゴールデンウィーク（GW）</td><td>黄金周</td><td>日本4月末〜5月初</td></tr>
+        <tr><td>シルバーウィーク</td><td>白银周</td><td>日本9月连休</td></tr>
+        <tr><td>お盆（ぼん）</td><td>盂兰盆节</td><td>8月13〜16日前后</td></tr>
+        <tr><td>年末年始（ねんまつねんし）</td><td>年末年初</td><td>12/29〜1/3</td></tr>
+        <tr><td>有給休暇（ゆうきゅうきゅうか）</td><td>带薪休假</td><td></td></tr>
+        <tr><td>振替休日（ふりかえきゅうじつ）</td><td>调休·补休</td><td></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 style="font-size:.95rem;color:var(--green-dark);margin:16px 0 6px;">② 旅行関連</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>日本語</th><th>中文</th></tr></thead>
+      <tbody>
+        <tr><td>観光地（かんこうち）</td><td>旅游景点</td></tr>
+        <tr><td>混雑（こんざつ）する</td><td>拥挤</td></tr>
+        <tr><td>ピークシーズン</td><td>旺季</td></tr>
+        <tr><td>オフシーズン</td><td>淡季</td></tr>
+        <tr><td>予約（よやく）する</td><td>预订</td></tr>
+        <tr><td>宿泊施設（しゅくはくしせつ）</td><td>住宿设施</td></tr>
+        <tr><td>新幹線（しんかんせん）</td><td>新干线</td></tr>
+        <tr><td>渋滞（じゅうたい）</td><td>堵车</td></tr>
+        <tr><td>帰省（きせい）する</td><td>回老家</td></tr>
+        <tr><td>行楽地（こうらくち）</td><td>休闲地/景点</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ====== 3 ====== -->
+<section>
+  <div class="section-header">
+    <span class="num">3</span>
+    <h2>表現パターン — 使える文法</h2>
+    <span class="time">10分</span>
+  </div>
+
+  <div class="grammar-grid">
+    <div class="grammar-item">
+      <div class="cn">有过……经历（经验）</div>
+      <div class="jp">〜たことがあります</div>
+      <div class="ex">日本のGWに旅行したことがあります</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">又……又……（列举）</div>
+      <div class="jp">〜たり〜たりします</div>
+      <div class="ex">混雑したり、値段が高くなったりします</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">与……相比</div>
+      <div class="jp">〜と比べて（くらべて）</div>
+      <div class="ex">中国と比べて、日本の連休は少ないです</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">比……更……</div>
+      <div class="jp">〜のほうが〜より〜</div>
+      <div class="ex">中国のほうが日本より連休の数が多いです</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">因为……</div>
+      <div class="jp">〜ので／〜から</div>
+      <div class="ex">人が多いので、早めに予約したほうがいいです</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">最好……（劝告）</div>
+      <div class="jp">〜たほうがいいです</div>
+      <div class="ex">旅行するなら、予約したほうがいいです</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">必须……</div>
+      <div class="jp">〜なければなりません</div>
+      <div class="ex">中国では振替出勤しなければなりません</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">听说……（传闻）</div>
+      <div class="jp">〜そうです</div>
+      <div class="ex">日本のGWはとても混むそうです</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">往往……（倾向）</div>
+      <div class="jp">〜ことが多いです</div>
+      <div class="ex">連休中は家で過ごすことが多いです</div>
+    </div>
+    <div class="grammar-item">
+      <div class="cn">与……相比（书面）</div>
+      <div class="jp">〜に比べて</div>
+      <div class="ex">日本に比べて、中国の休暇制度は…</div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== 4 ====== -->
+<section>
+  <div class="section-header">
+    <span class="num">4</span>
+    <h2>会話の流れ — メインディスカッション</h2>
+    <span class="time">25〜30分</span>
+  </div>
+
+  <!-- Step A -->
+  <div class="step-flow">
+    <div class="step">
+      <div class="step-letter">A</div>
+      <div class="step-body">
+        <div class="step-title">日中祝日的区别</div>
+        <ul>
+          <li><strong>老师问</strong>：中国にどんな祝日がありますか？ → <span style="color:#555">春節、国慶節、労働節…</span></li>
+          <li><strong>老师问</strong>：連休は年に何回ありますか？ → <span style="color:#555">主に3回（春節・国慶節・労働節）</span></li>
+          <li><strong>老师问</strong>：振替出勤（ふりかえしゅっきん）がありますか？ → <span style="color:#555">はい、前後の週末に出勤することが多いです</span></li>
+          <li><strong>老师问</strong>：日本の祝日を知っていますか？ → <span style="color:#555">GW、お盆、年末年始…</span></li>
+          <li><strong>老师问</strong>：日本の祝日についてどう思いますか？ → <span style="color:#555">月曜日が多いから、3連休になりやすい</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Step B -->
+    <div class="step">
+      <div class="step-letter">B</div>
+      <div class="step-body">
+        <div class="step-title">日本节日系统特点</div>
+        <div class="card" style="margin:4px 0;">
+          <div class="card-title">📌 老师讲解要点</div>
+          <ul>
+            <li>「国民の祝日」= 每年16个法定节日</li>
+            <li>节日若落在周日 → 顺延至周一为「振替休日（调休日）」</li>
+            <li>两个节日之间的工作日 → 也成为「国民の休日」</li>
+            <li>GW = 4/29（昭和の日）〜5/5（こどもの日）前后连休</li>
+            <li>盂兰盆节虽非法定节日，但多数公司放假</li>
+            <li>日本人带薪休假取得率约60％（与中国不同）</li>
+          </ul>
+        </div>
+        <p style="font-size:.85rem;color:#666;">→ 学生听后提问或发表感想</p>
+      </div>
+    </div>
+
+    <!-- Step C -->
+    <div class="step">
+      <div class="step-letter">C</div>
+      <div class="step-body">
+        <div class="step-title">旅行习惯的差异</div>
+        <ul>
+          <li><strong>老师问</strong>：連休に旅行しますか？ → <span style="color:#555">はい、でもとても混みます</span></li>
+          <li><strong>老师问</strong>：どこに行くことが多いですか？ → <span style="color:#555">国内の観光地／海外</span></li>
+          <li><strong>老师问</strong>：予約はいつしますか？ → <span style="color:#555">1〜2ヶ月前に予約します</span></li>
+          <li><strong>老师补充</strong>：日本人は連休に帰省する人もいれば、海外旅行に行く人もいます</li>
+          <li><strong>老师问</strong>：渋滞はひどいですか？ → <span style="color:#555">高速道路がとても込みます</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Step D -->
+    <div class="step">
+      <div class="step-letter">D</div>
+      <div class="step-body">
+        <div class="step-title">聊聊理想的假期</div>
+        <ul>
+          <li><strong>老师问</strong>：理想（りそう）の休暇（きゅうか）は？ → <span style="color:#555">〜日間くらいの旅行がしたいです</span></li>
+          <li><strong>老师问</strong>：どこに行きたいですか？ → <span style="color:#555">北海道／京都／沖縄</span></li>
+          <li><strong>老师问</strong>：日本で一番行きたい観光地は？ → <span style="color:#555">〜に行ってみたいです。なぜなら〜からです</span></li>
+          <li><strong>老师问</strong>：どんなことをしたいですか？ → <span style="color:#555">おいしいものを食べたり、温泉に入ったりしたいです</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== 5 ====== -->
+<section>
+  <div class="section-header">
+    <span class="num">5</span>
+    <h2>ロールプレイ — 会話練習</h2>
+    <span class="time">5〜10分</span>
+  </div>
+
+  <div class="rp-box">
+    <div class="rp-title">🎭 场景①：假期旅行计划</div>
+    <div class="rp-line"><span class="speaker">A：</span>ゴールデンウィーク、どこか行く予定ありますか？</div>
+    <div class="rp-line"><span class="speaker">B：</span>まだ決めていないんです。でも、どこも混みそうですよね。</div>
+    <div class="rp-line"><span class="speaker">A：</span>そうですね。海外はどうですか？予約は早めにしたほうがいいですよ。</div>
+    <div class="rp-line"><span class="speaker">B：</span>そうですね。考えてみます。</div>
+  </div>
+
+  <div class="rp-box">
+    <div class="rp-title">🎭 场景②：分享旅行经历</div>
+    <div class="rp-line"><span class="speaker">A：</span>先週の連休、何をしましたか？</div>
+    <div class="rp-line"><span class="speaker">B：</span>家族と杭州（ハンジョウ）に行きました。でも、すごく混んでいて大変でした。</div>
+    <div class="rp-line"><span class="speaker">A：</span>やっぱり連休はどこも混みますよね。</div>
+    <div class="rp-line"><span class="speaker">B：</span>ええ。次はオフシーズンに行こうと思っています。</div>
+  </div>
+</section>
+
+<!-- ====== 6 ====== -->
+<section>
+  <div class="section-header">
+    <span class="num">6</span>
+    <h2>まとめ &amp; フィードバック</h2>
+    <span class="time">5分</span>
+  </div>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>老师的提问</th></tr></thead>
+      <tbody>
+        <tr><td>今日の会話で難しかった表現は？</td></tr>
+        <tr><td>中国と日本で一番違うと思った点は？</td></tr>
+        <tr><td>次のレッスンで話したいテーマは？</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ====== 老师提示 ====== -->
+<section>
+  <div class="section-header">
+    <span class="num">—</span>
+    <h2>📌 老师提示 — 引导对话的技巧</h2>
+  </div>
+  <ul class="tip-list">
+    <li><strong>促（うなが）す比較</strong> — 「中国ではどうですか？」「日本とどう違いますか？」</li>
+    <li><strong>聞く経験</strong> — 「ゴールデンウィークに旅行したことがありますか？」</li>
+    <li><strong>聞く理由</strong> — 「なぜ行きたいですか？」「どうしてそう思いますか？」</li>
+    <li><strong>聞く感想</strong> — 「日本の祝日システムについてどう思いますか？」</li>
+  </ul>
+</section>
+
+<!-- ====== 追加 ====== -->
+<section>
+  <div class="section-header">
+    <span class="num">＋</span>
+    <h2>追加トピック（時間が余ったら）</h2>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:6px;">
+    <span class="tag">お盆 vs 清明節 — 祭祀祖先的文化</span>
+    <span class="tag">年末年始の過ごし方</span>
+    <span class="tag">観光公害（オーバーツーリズム）</span>
+    <span class="tag">キャッシュレス事情（日本現金 vs 中国QR）</span>
+  </div>
+</section>
+
+<footer>
+  作成日：2026-07-04 &nbsp;·&nbsp; N3-N4 日语口语练习 &nbsp;·&nbsp; 🗾 节假日旅游
+</footer>
+
+</div>
+</body>
+</html>
